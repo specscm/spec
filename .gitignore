@@ -1,0 +1,22 @@
+# Rust build artifacts
+/target/
+debug/
+*.pdb
+
+# Cargo lock for binaries
+# Cargo.lock is committed for binary crates
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.*

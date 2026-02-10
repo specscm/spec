@@ -1,0 +1,8 @@
+[package]
+name = "spec"
+version = "0.1.0"
+edition = "2024"
+description = "A CLI tool for scanning project files and generating spec documents"
+
+[dependencies]
+clap = { version = "4.5.57", features = ["derive"] }
