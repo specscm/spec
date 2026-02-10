@@ -1,6 +1,7 @@
 use clap::{Parser, Subcommand};
 
 mod commands;
+mod specbook;
 
 /// A CLI tool for scanning project files and generating spec documents
 #[derive(Parser)]

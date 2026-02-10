@@ -1,0 +1,7 @@
+project: "spec"
+output_dir: ".spec"
+includes:
+  - "src/**"
+excludes:
+  - "target"
+  - "node_modules"

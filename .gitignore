@@ -3,6 +3,9 @@
 debug/
 *.pdb
 
+# Scan output
+.spec/
+
 # Cargo lock for binaries
 # Cargo.lock is committed for binary crates
 

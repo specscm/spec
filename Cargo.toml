@@ -6,3 +6,5 @@ description = "A CLI tool for scanning project files and generating spec documen
 
 [dependencies]
 clap = { version = "4.5.57", features = ["derive"] }
+serde = { version = "1.0.228", features = ["derive"] }
+serde_yaml = "0.9.34"
